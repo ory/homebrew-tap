@@ -5,28 +5,28 @@
 class OryAgent < Formula
   desc "Deploy and manage Ory Agent Security runtime identities"
   homepage "https://www.ory.com/"
-  version "1.10.4"
+  version "1.11.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ory/ory-agent/releases/download/v1.10.4/ory-agent_1.10.4_darwin_amd64.tar.gz"
-      sha256 "c2516c7de2f95a6ac9f15f2caa8d9be17759228a35b613b4d2c099e7033662a3"
+      url "https://github.com/ory/ory-agent/releases/download/v1.11.0/ory-agent_1.11.0_darwin_amd64.tar.gz"
+      sha256 "93cb39ed21e7c1495c710f7443dd9b5e2c69de49840bc184df5e9ec85f0c27a6"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ory/ory-agent/releases/download/v1.10.4/ory-agent_1.10.4_darwin_arm64.tar.gz"
-      sha256 "2e55acf55f4b20eb42f99028b75f33cd912ba436ce9985dccf055f9a9fd4b627"
+      url "https://github.com/ory/ory-agent/releases/download/v1.11.0/ory-agent_1.11.0_darwin_arm64.tar.gz"
+      sha256 "1fb261ebe10f54b67c3384426c6daba6290651f8e56a6ab09bccaa791ebc8c8c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ory/ory-agent/releases/download/v1.10.4/ory-agent_1.10.4_linux_amd64.tar.gz"
-      sha256 "b360ebc12f0304940cbdde9e7452a543d6853b10f2368d99aaab88fa32d7a51d"
+      url "https://github.com/ory/ory-agent/releases/download/v1.11.0/ory-agent_1.11.0_linux_amd64.tar.gz"
+      sha256 "25b921ed1f055f6ba532fe624b9767ac1c07daf735592e9f26afbfd2c78dfdbc"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ory/ory-agent/releases/download/v1.10.4/ory-agent_1.10.4_linux_arm64.tar.gz"
-      sha256 "9888be248bdeb320f74c139fafb1e1cd5f6bd270ef75be0521afce1e8c550c32"
+      url "https://github.com/ory/ory-agent/releases/download/v1.11.0/ory-agent_1.11.0_linux_arm64.tar.gz"
+      sha256 "1c77e83e59c52203a25e089aa76a2074467686d664fe1e78a4edb8c47333f922"
     end
   end
 
